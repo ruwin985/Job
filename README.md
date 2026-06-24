@@ -54,6 +54,8 @@ python -m playwright install chromium
 
 ```bash
 python pipeline.py iOS
+如果报错就使用：
+python3 pipeline.py iOS
 ```
 
 会默认执行：
